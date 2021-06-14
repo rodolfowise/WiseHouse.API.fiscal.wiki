@@ -5,10 +5,10 @@ Biblioteca de integracoes fiscais, em conformidade com a legislacao xxxhhh,  e o
 
 Funcoes:
 
-1
-2
-3
-4
+1 -----
+2 ----------
+3 ------
+4 ------
 
 
 
