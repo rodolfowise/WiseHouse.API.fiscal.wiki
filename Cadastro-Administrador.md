@@ -1,4 +1,3 @@
-<!DOCTYPE html PUBLIC "-//Tigris//DTD XHTML 1.0 Transitional//EN" "http://style.tigris.org/tigris_transitional.dtd">
 <html>
   <head>
     <meta http-equiv="content-type" content="text/html;
